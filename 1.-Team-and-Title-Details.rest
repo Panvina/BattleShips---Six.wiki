@@ -1,5 +1,5 @@
 Welcome to the BattleShips---Six wiki!
-`/n This is an outline of the team members and the title of the game that we will be working on.`
+This is an outline of the team members and the title of the game that we will be working on.
 
 # **Battleships**
 Team number: 6

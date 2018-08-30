@@ -2,3 +2,7 @@ Below is a list of extension ideas and new features.
 
 1. Upgrade the colour scheme of the game, include more visuals, and improve the visibility of the game.
 2. Add a tool called "radar" that can help to reveal the location of a battleship.
+3. The winner of the match should be announced as a 'banner' that overlaps the screen. 
+4. The player should have an option to save their scores or not. 
+5. An option to change the screen resolution of the game.
+6. The game should provide more details about the status of the enemy ships during gameplay. 

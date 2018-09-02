@@ -30,7 +30,6 @@
 * Insert one space between the comment delimiter (//) and the comment text.
 * Do not create formatted blocks of asterisks around comments.
 
-
 ***
 
 **References:**

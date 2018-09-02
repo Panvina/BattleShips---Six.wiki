@@ -30,6 +30,9 @@
 * Insert one space between the comment delimiter (//) and the comment text.
 * Do not create formatted blocks of asterisks around comments.
 
+
+***
+
 **References:**
 * https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/general-naming-conventions
 * https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions

@@ -39,6 +39,7 @@ Actually a GameMain file which opens a graphics window, loads resources, etc.
 **All the code are documented, but lack of explanation of what the file does**
 ### 6. GameResources.vb
 * Stores, loads, and plays/displays all game media resources (images, audio, etc.)
+* **siren.wav is missing**
 
 **Lack of explanation for LoadResources(), ShowLoadingScreen(), PlaySwinGameIntro(), ShowMessage(), EndLoadingScreen()**
 ### 7. GameState.vb

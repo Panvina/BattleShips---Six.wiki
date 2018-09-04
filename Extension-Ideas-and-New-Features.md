@@ -5,4 +5,5 @@ Below is a list of extension ideas and new features.
 3. The winner of the match should be announced as a 'banner' that overlaps the screen. 
 4. The player should have an option to save their scores or not. 
 5. An option to change the screen resolution of the game.
-6. The game should provide more details about the status of the enemy ships during gameplay. 
+6. An option to change the volume of the game as it can be too loud.
+7. The game should provide more details about the status of the enemy ships during gameplay. 

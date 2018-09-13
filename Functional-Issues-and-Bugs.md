@@ -5,4 +5,4 @@ Below is a list of functional issues.
 3. Starting the gaming - the player may not be able to 'start' the game after the deployment of their ships. 
 4. Saving - the player will lose their saved scores off the scoreboard once they reload the game. 
 5. Deployment Controller - once the game starts, the ships may automatically redeployed to a different grid.
-6. Difficulty Level - only 'Hard' mode can be selected by the player. 
+6. Difficulty Level - the player can only select 'Hard' mode.

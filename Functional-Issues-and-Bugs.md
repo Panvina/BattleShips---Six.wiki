@@ -6,3 +6,4 @@ Below is a list of functional issues.
 4. Saving - the player will lose their saved scores off the scoreboard once they reload the game. 
 5. Deployment Controller - once the game starts, the ships may automatically redeployed to a different grid.
 6. Difficulty Level - the player can only select 'Hard' mode.
+7. Explosion Animation - this animation is missing from the code.

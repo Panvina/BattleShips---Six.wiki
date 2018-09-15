@@ -10,3 +10,4 @@ Below is a list of extension ideas and new features.
 8. Increase the number of characters input for entering the player's scores.
 9. Enable an option to clear a specified score off the scoreboard.
 10. Enable an option to go back to the main menu during the start of the game without having to press the 'Esc' button.    
+11. The player will be able to change the background color of the game.

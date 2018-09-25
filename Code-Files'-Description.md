@@ -84,9 +84,7 @@ Actually a GameMain file which opens a graphics window, loads resources, etc.
 * Defines difficulty level - Medium level
 **All the code are clearly explained.**
 ### 3. AIPlayer.vb
-* Difficulty level - Easy level 
-  * Randomly deploy ships
-  * generate coordinates and shoot at tiles 
+* abstract class of other AIPlayer class
 
 **All the code are clearly documented**
 ### 4. AIOption.vb
